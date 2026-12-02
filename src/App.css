@@ -26,11 +26,28 @@
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   color: #183c32;
   font-size: 17px;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-decoration: none;
+}
+
+.brand-pin {
+  width: 19px;
+  height: 19px;
+  flex: none;
+}
+
+.brand-pin path {
+  fill: #75934b;
+}
+
+.brand-pin circle {
+  fill: #fffefa;
 }
 
 .brand span {
@@ -188,20 +205,11 @@
   object-fit: cover;
 }
 
-.image-credit {
-  position: absolute;
-  right: 10px;
-  bottom: 10px;
-  padding: 6px 9px;
-  border-radius: 6px;
-  background: rgb(24 60 50 / 82%);
-  color: #fffefa;
-  font-size: 10px;
-  text-decoration: none;
-}
-
-.image-credit:hover {
-  background: #75934b;
+.city-reveal-text {
+  margin: 0 0 16px;
+  color: #73796d;
+  font-size: 13px;
+  line-height: 1.5;
 }
 
 .card-top {
@@ -428,6 +436,24 @@
   font-size: 12px;
   cursor: pointer;
   transition: color 180ms ease, background-color 180ms ease;
+}
+
+.image-source-button {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 15px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: #73796d;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 180ms ease, background-color 180ms ease;
+}
+
+.image-source-button:hover,
+.image-source-button:focus-visible {
+  background: #75934b;
+  color: #fffefa;
 }
 
 .hint-button:hover,
