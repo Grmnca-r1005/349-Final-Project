@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Paris",
+    "country": "France",
+    "acceptedAnswers": ["Paris"],
+    "hint": "This city is famous for its iron tower and the River Seine."
+  },
+  {
+    "name": "Tokyo",
+    "country": "Japan",
+    "acceptedAnswers": ["Tokyo", "Tokyo City"],
+    "hint": "This city is Japan's capital and one of the world's largest cities."
+  },
+  {
+    "name": "New York City",
+    "country": "United States",
+    "acceptedAnswers": ["New York City", "New York", "NYC"],
+    "hint": "The Statue of Liberty welcomes visitors to this city."
+  },
+  {
+    "name": "Rome",
+    "country": "Italy",
+    "acceptedAnswers": ["Rome", "Roma"],
+    "hint": "The Colosseum and the Trevi Fountain are both here."
+  },
+  {
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "acceptedAnswers": ["Rio de Janeiro", "Rio"],
+    "hint": "This coastal city sits beneath the Christ the Redeemer statue."
+  },
+  {
+    "name": "Cairo",
+    "country": "Egypt",
+    "acceptedAnswers": ["Cairo", "Al Qahirah", "Al-Qahirah"],
+    "hint": "This city is a gateway to the nearby Giza pyramids."
+  },
+  {
+    "name": "Sydney",
+    "country": "Australia",
+    "acceptedAnswers": ["Sydney"],
+    "hint": "Its harbor is known for a sail-shaped opera house."
+  },
+  {
+    "name": "Istanbul",
+    "country": "Türkiye",
+    "acceptedAnswers": ["Istanbul", "İstanbul"],
+    "hint": "This city spans two continents, divided by the Bosphorus."
+  },
+  {
+    "name": "Mexico City",
+    "country": "Mexico",
+    "acceptedAnswers": ["Mexico City", "Ciudad de Mexico", "Ciudad de México", "CDMX"],
+    "hint": "This high-altitude capital was built near the site of Tenochtitlan."
+  },
+  {
+    "name": "London",
+    "country": "United Kingdom",
+    "acceptedAnswers": ["London"],
+    "hint": "Big Ben and the River Thames are associated with this city."
+  },
+  {
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "acceptedAnswers": ["Amsterdam"],
+    "hint": "Canals and narrow gabled houses shape this Dutch capital."
+  },
+  {
+    "name": "Barcelona",
+    "country": "Spain",
+    "acceptedAnswers": ["Barcelona"],
+    "hint": "Antoni Gaudí designed the still-unfinished Sagrada Família here."
+  },
+  {
+    "name": "Madrid",
+    "country": "Spain",
+    "acceptedAnswers": ["Madrid"],
+    "hint": "The Prado Museum is a major landmark in this Spanish capital."
+  },
+  {
+    "name": "Lisbon",
+    "country": "Portugal",
+    "acceptedAnswers": ["Lisbon", "Lisboa"],
+    "hint": "Yellow trams climb the hills of this city beside the Tagus River."
+  },
+  {
+    "name": "Berlin",
+    "country": "Germany",
+    "acceptedAnswers": ["Berlin"],
+    "hint": "The Brandenburg Gate stands in this German capital."
+  },
+  {
+    "name": "Munich",
+    "country": "Germany",
+    "acceptedAnswers": ["Munich", "München"],
+    "hint": "This Bavarian city hosts the annual Oktoberfest."
+  },
+  {
+    "name": "Vienna",
+    "country": "Austria",
+    "acceptedAnswers": ["Vienna", "Wien"],
+    "hint": "This city is closely associated with Mozart and classical music."
+  },
+  {
+    "name": "Prague",
+    "country": "Czechia",
+    "acceptedAnswers": ["Prague", "Praha"],
+    "hint": "The Charles Bridge crosses the Vltava River in this city."
+  },
+  {
+    "name": "Budapest",
+    "country": "Hungary",
+    "acceptedAnswers": ["Budapest"],
+    "hint": "The Danube divides the historic sides of this Hungarian capital."
+  },
+  {
+    "name": "Athens",
+    "country": "Greece",
+    "acceptedAnswers": ["Athens", "Athina"],
+    "hint": "The ancient Acropolis overlooks this Greek capital."
+  },
+  {
+    "name": "Stockholm",
+    "country": "Sweden",
+    "acceptedAnswers": ["Stockholm"],
+    "hint": "This Swedish capital spreads across islands in an archipelago."
+  },
+  {
+    "name": "Oslo",
+    "country": "Norway",
+    "acceptedAnswers": ["Oslo"],
+    "hint": "This Norwegian capital sits at the end of a fjord."
+  },
+  {
+    "name": "Copenhagen",
+    "country": "Denmark",
+    "acceptedAnswers": ["Copenhagen", "København"],
+    "hint": "The Little Mermaid statue is a well-known sight in this city."
+  },
+  {
+    "name": "Helsinki",
+    "country": "Finland",
+    "acceptedAnswers": ["Helsinki"],
+    "hint": "This Finnish capital faces the Gulf of Finland."
+  },
+  {
+    "name": "Dublin",
+    "country": "Ireland",
+    "acceptedAnswers": ["Dublin", "Baile Átha Cliath"],
+    "hint": "The River Liffey flows through this Irish capital."
+  },
+  {
+    "name": "Edinburgh",
+    "country": "United Kingdom",
+    "acceptedAnswers": ["Edinburgh"],
+    "hint": "A castle sits atop an ancient volcanic rock in this Scottish capital."
+  },
+  {
+    "name": "Brussels",
+    "country": "Belgium",
+    "acceptedAnswers": ["Brussels", "Bruxelles", "Brussel"],
+    "hint": "The Grand Place is at the heart of this Belgian capital."
+  },
+  {
+    "name": "Zurich",
+    "country": "Switzerland",
+    "acceptedAnswers": ["Zurich", "Zürich"],
+    "hint": "This Swiss city sits beside a lake and is known as a global finance hub."
+  },
+  {
+    "name": "Geneva",
+    "country": "Switzerland",
+    "acceptedAnswers": ["Geneva", "Genève"],
+    "hint": "A tall water jet rises from the lake in this Swiss city."
+  },
+  {
+    "name": "Venice",
+    "country": "Italy",
+    "acceptedAnswers": ["Venice", "Venezia"],
+    "hint": "Gondolas travel along canals instead of roads in this city."
+  },
+  {
+    "name": "Florence",
+    "country": "Italy",
+    "acceptedAnswers": ["Florence", "Firenze"],
+    "hint": "The Renaissance artist Michelangelo created David in this city."
+  },
+  {
+    "name": "Naples",
+    "country": "Italy",
+    "acceptedAnswers": ["Naples", "Napoli"],
+    "hint": "This southern Italian city is known as the birthplace of pizza."
+  },
+  {
+    "name": "Marrakech",
+    "country": "Morocco",
+    "acceptedAnswers": ["Marrakech", "Marrakesh"],
+    "hint": "The Jemaa el-Fnaa square is a gathering place in this Moroccan city."
+  },
+  {
+    "name": "Cape Town",
+    "country": "South Africa",
+    "acceptedAnswers": ["Cape Town", "Kaapstad"],
+    "hint": "Table Mountain overlooks this coastal South African city."
+  },
+  {
+    "name": "Nairobi",
+    "country": "Kenya",
+    "acceptedAnswers": ["Nairobi"],
+    "hint": "A national park with wild animals borders this Kenyan capital."
+  },
+  {
+    "name": "Lagos",
+    "country": "Nigeria",
+    "acceptedAnswers": ["Lagos"],
+    "hint": "This large Nigerian city sits on the Gulf of Guinea."
+  },
+  {
+    "name": "Accra",
+    "country": "Ghana",
+    "acceptedAnswers": ["Accra"],
+    "hint": "This coastal city is the capital of Ghana."
+  },
+  {
+    "name": "Bangkok",
+    "country": "Thailand",
+    "acceptedAnswers": ["Bangkok", "Krung Thep Maha Nakhon"],
+    "hint": "The Chao Phraya River runs through this Thai capital."
+  },
+  {
+    "name": "Singapore",
+    "country": "Singapore",
+    "acceptedAnswers": ["Singapore"],
+    "hint": "This island city-state is known for Gardens by the Bay."
+  },
+  {
+    "name": "Seoul",
+    "country": "South Korea",
+    "acceptedAnswers": ["Seoul"],
+    "hint": "This South Korean capital is crossed by the Han River."
+  },
+  {
+    "name": "Beijing",
+    "country": "China",
+    "acceptedAnswers": ["Beijing", "Peking"],
+    "hint": "The Forbidden City is located in this Chinese capital."
+  },
+  {
+    "name": "Shanghai",
+    "country": "China",
+    "acceptedAnswers": ["Shanghai"],
+    "hint": "The Bund faces the futuristic Pudong skyline across the river."
+  },
+  {
+    "name": "Mumbai",
+    "country": "India",
+    "acceptedAnswers": ["Mumbai", "Bombay"],
+    "hint": "The Gateway of India stands on the waterfront of this city."
+  },
+  {
+    "name": "Delhi",
+    "country": "India",
+    "acceptedAnswers": ["Delhi", "New Delhi"],
+    "hint": "The Red Fort and India Gate are landmarks in this Indian capital region."
+  },
+  {
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "acceptedAnswers": ["Dubai"],
+    "hint": "The Burj Khalifa rises above this city in the United Arab Emirates."
+  }
+]
