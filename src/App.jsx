@@ -137,6 +137,10 @@ export default function App() {
         <header className="topbar">
           <div className="brand-and-best">
             <a className="brand" href="/" aria-label="City Guesser home">
+              <svg className="brand-pin" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2a8 8 0 0 0-8 8c0 5 8 12 8 12s8-7 8-12a8 8 0 0 0-8-8z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
               CITY<span>GUESSER</span>
             </a>
             <p className="best-score">BEST SCORE <strong>{bestScore.toLocaleString()}</strong></p>
@@ -158,6 +162,10 @@ export default function App() {
       <header className="topbar">
         <div className="brand-and-best">
           <a className="brand" href="/" aria-label="City Guesser home">
+            <svg className="brand-pin" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2a8 8 0 0 0-8 8c0 5 8 12 8 12s8-7 8-12a8 8 0 0 0-8-8z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
             CITY<span>GUESSER</span>
           </a>
           <p className="best-score">BEST SCORE <strong>{bestScore.toLocaleString()}</strong></p>
@@ -181,11 +189,6 @@ export default function App() {
                 alt="City scene for this round"
                 onError={() => setCityImage(null)}
               />
-              {cityImage.articleUrl && (
-                <a className="image-credit" href={cityImage.articleUrl} target="_blank" rel="noreferrer">
-                  Image source
-                </a>
-              )}
             </>
           ) : (
             <div className="photo-placeholder" role="img" aria-label="City photo is loading or unavailable">
@@ -195,6 +198,12 @@ export default function App() {
             </div>
           )}
         </div>
+
+        {roundComplete && (
+          <p className="city-reveal-text">
+            This is {currentCity.name}, in {currentCity.country}. {currentCity.hint}
+          </p>
+        )}
 
         <form className="guess-form" onSubmit={handleSubmit}>
           <label className="visually-hidden" htmlFor="city-guess">
@@ -220,6 +229,11 @@ export default function App() {
           <button className="hint-button" type="button" onClick={() => setHintVisible(true)}>
             Hint
           </button>
+          {roundComplete && cityImage?.articleUrl && (
+            <a className="image-source-button" href={cityImage.articleUrl} target="_blank" rel="noreferrer">
+              Image source
+            </a>
+          )}
           {roundComplete && (
             <button className="next-button" type="button" onClick={handleNextRound}>
               {roundIndex + 1 === rounds ? 'FINISH' : 'NEXT'} →
